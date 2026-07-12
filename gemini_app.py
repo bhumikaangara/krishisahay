@@ -7,7 +7,8 @@ from google import genai
 # =====================================
 # 🔑 SET YOUR GOOGLE AI STUDIO API KEY
 # =====================================
-GEMINI_API_KEY = genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
+GEMINI_API_KEY = os.getenv("GOOGLE_API_KEY")
+genai.configure(api_key=GEMINI_API_KEY)
 
 # Create Gemini client
 client = genai.Client(api_key=GEMINI_API_KEY)
